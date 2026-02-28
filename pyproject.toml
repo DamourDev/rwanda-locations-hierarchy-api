@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rwanda-locations-api"
+version = "1.0.0"
+description = "A reusable Django app providing the complete administrative hierarchy of Rwanda."
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "Jean D'Amour NKURUNZIZA", email = "nkurunzizajeandamour20@gmail.com"}
+]
+dependencies = [
+    "Django>=4.0",
+]
+
+[tool.setuptools.package-data]
+"locations" = ["data.json"]
